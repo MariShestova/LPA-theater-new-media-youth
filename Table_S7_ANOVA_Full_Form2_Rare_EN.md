@@ -1,4 +1,4 @@
-**APPENDIX 2**
+**APPENDIX 1**
 
 **Table 3. Results of robust ANOVA based on Form-2 data in the sample of young people who rarely attend theaters**
 
